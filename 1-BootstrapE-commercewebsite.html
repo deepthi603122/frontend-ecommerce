@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+    <!--IT IS PRESENT IN INSTALL CDN-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+   
+  
+   <style>
+    .hero{
+      background:linear-gradient(to right, rgba(0,0,0,0.7), rgba(0,0,0,0.3), rgba(0,0,0,0.7)),
+      url("https://img.freepik.com/free-photo/black-friday-sales-sign-neon-light_23-2151833076.jpg?semt=ais_hybrid&w=740&q=80");
+      background-position:center;
+      background-size:cover;
+      height:90vh;
+    }
+    .hero h1{
+      font-size:3.5rem;
+    }
+
+      .card img {
+      height: 300px;          /* Same image height */
+      object-fit: cover;      /* Prevent image distortion */
+    }
+
+   </style>
+</head>
+  <body>
+    
+    <nav class="navbar navbar-expand-lg  navbar-dark bg-dark sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#" >ShopEasy</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav ms-auto">
+        <a class="nav-link"href="#Home">Home</a>
+        <a class="nav-link" href="#Products">Products</a>
+        <a class="nav-link" href="#About">About</a>
+        <a class="nav-link" href="#Contact">Contact</a>
+        <!--BOOTSTRAP,ICONS-->
+        <a class="nav-link" href="#Cart"><i class="bi bi-cart"></i></a>
+       
+      </div>
+    </div>
+  </div>
+</nav>
+<section id="Home" class="hero d-flex justify-content-center align-items-center flex-column">
+  <h1 class="text-white fw-bold">Best Online Shopping Experience</h1>
+  <p class="text-white lead">Trendy products .Best prices .Fast delivery</p>
+  <button class="btn btn-warning">Shop Now</button>
+
+</section>
+
+
+<!--------------------------------------------------------------------------PRODUCTS SECTION---------------------------------------------------------------------------------------------------------------->
+<section id="Products" class="text-center">
+   <div class="container">
+    <h2 class="fw-bold">Featured Products</h2>
+     <div class="row">
+
+      <!---------CARD 1---------->
+      <div class="col-3">
+        <div class="card" style="width:18rem;">
+          <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/ethnic-set/i/a/r/m-002-coe-colors-of-earth-original-imahkmqdugfc8kyr.jpeg?q=70"
+          class="card-img-top" alt="not-found">
+          <div class="card-body">
+               <h3 class="card-title">Kurthi</h3>
+               <p class="card-text lead">Traditional Ethnic Kurthi's</p>
+               <p class="card-text">Rs.1299</p>
+               <button class="btn btn-dark">Add To Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-3">
+        <div class="card" style="width:18rem;">
+          <img src="https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/w/z/h/-original-imahggetkf6y67sr.jpeg?q=70"
+          class="card-img-top" alt="not-found">
+          <div class="card-body">
+               <h3 class="card-title">Iphone</h3>
+               <p class="card-text lead">Apple Iphone 16 Pro</p>
+               <p class="card-text">Rs.100000</p>
+               <button class="btn btn-dark">Add To Cart</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-3">
+        <div class="card" style="width:18rem;">
+          <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/kids-apparel-combo/e/p/e/6-12-months-maroon05-jim-trend-original-imah8kqwqyftqkgj.jpeg?q=70 "
+          class="card-img-top" alt="not-found" style="height: 270px;">
+          <div class="card-body">
+               <h3 class="card-title">Tshirt</h3>
+               <p class="card-text lead">Baby comfy outfit</p>
+               <p class="card-text">Rs.2000</p>
+               <button class="btn btn-dark">Add To Cart</button>
+          </div>
+        </div>
+      </div>
+      
+    
+    <div class="col-3">
+        <div class="card" style="width:18rem;">
+          <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/backpack/p/v/0/-original-imahgusu3ugzfhmf.jpeg?q=70"
+          class="card-img-top" alt="not-found">
+          <div class="card-body">
+               <h3 class="card-title">Sky-Bags</h3>
+               <p class="card-text lead">Durable travel backpack</p>
+               <p class="card-text">Rs.5000</p>
+               <button class="btn btn-dark">Add To Cart</button>
+          </div>
+        </div>
+      </div>
+    
+
+    <div class="col-3">
+        <div class="card" style="width:18rem;">
+          <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/watch/0/o/u/-original-imahftq4ejm99zfa.jpeg?q=70"
+          class="card-img-top" alt="not-found">
+          <div class="card-body">
+               <h3 class="card-title">Analog-Watch</h3>
+               <p class="card-text lead">timex Black Dial</p>
+               <p class="card-text">Rs.6000</p>
+               <button class="btn btn-dark">Add To Cart</button>
+          </div>
+        </div>
+    </div>
+
+
+
+     <div class="col-3">
+        <div class="card" style="width:18rem;">
+          <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/hand-messenger-bag/s/x/q/-original-imahjyz9czzdac8n.jpeg?q=70"
+          class="card-img-top" alt="not-found" style="height: 300px">
+          <div class="card-body">
+               <h3 class="card-title">Gucci-Bag</h3>
+               <p class="card-text lead">Luxury Italian handbag</p>
+               <p class="card-text">Rs.20000</p>
+               <button class="btn btn-dark">Add To Cart</button>
+          </div>
+        </div>
+     </div>
+
+
+<!---------------------------------------------------------------------ABOUT SECTION----------------------------------------------------------------------------------------------------------------->
+
+<section id="About" class="about py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center">
+
+      <!---CARD 1--->
+
+      <div class="col-6">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPi-KypAYRJvP5VjLgAKrnJn54ZRDD_soLOw&s"
+            alt="not-found" class="img-fluid rounded w-75 ms-4"></div>
+  
+      
+       <div class="col-6">
+            <h3 class="fw-bold">About ShopEasy</h3>
+            <p>ShopEasy is a modern E-commerce Platform built using Bootstrap.
+              We Provide Quality Products at affordable prices with fast delivery.
+            </p>
+
+            <button class="btn btn-outline-dark">Learn More</button>
+      </div>       
+      </div>
+      </div>
+
+
+    
+      
+</section>
+
+
+<!-----------------------------------------------------------------------PAYMENT DETAILS--------------------------------------->
+
+<section id="Payment" class="payment py-4 text-center">
+  <h3 class="fw-bold text-center">Payment Details</h3>
+  <div class="container">
+    <div class="row justify-content-center">
+          <div class="col-6">
+    <form class="py-2">
+      <input class="form-control mb-3" type="number" placeholder="Enter Your card number">
+      <input class="form-control mb-3" type="text" placeholder="Enter Your UPI Number">
+      <input class="form-control mb-3" type="text" placeholder="Enter Holder Name">
+      <button class="btn btn-success w-100">Payment Now</button>
+    </form>
+
+  </div>
+  </div>
+</div>
+</section>
+
+
+<!------------------------------------------------------------------------CONTACT US----------------------------------------------------->
+
+
+<section id="Payment" class="payment py-4 text-center">
+  <h3 class="fw-bold text-center">Contact Us</h3>
+  <div class="container">
+    <div class="row justify-content-center">
+          <div class="col-6">
+    <form class="py-2">
+      <input class="form-control mb-3" type="text" placeholder="Your Name">
+      <input class="form-control mb-3" type="text" placeholder="Your Email">
+      <textarea rows="2" class="form-control mb-3" placeholder="Message">Message</textarea>
+      <button class="btn btn-dark w-100 mb-2">Send Message</button>
+    </form>
+
+  </div>
+  </div>
+</div>
+</section>
+
+
+<!---------------------------------------------------------------------------FOOTER SECTION----------------------------------------------->
+
+<footer class="bg-dark text-center">
+  <p class="text-light">&copy2026 ShopEasy. All Rights Reserved</p>
+  <i class="bi bi-facebook text-light mx-2 p-1 mb-5"></i>
+  <i class="bi bi-twitter text-light mx-2"></i>
+  <i class="bi bi-instagram text-light mx-2"></i>
+
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
+
+
